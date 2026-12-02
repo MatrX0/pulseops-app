@@ -223,11 +223,5 @@ What the suites prove:
 
 ---
 
-## Portfolio demo
-
-A 60-second walkthrough (live polling, flap prevention, SSRF rejection, mobile incident alert) is scripted shot by shot in [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
-
----
-
 ## License
 MIT

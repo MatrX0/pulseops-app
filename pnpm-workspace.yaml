@@ -1,0 +1,11 @@
+packages:
+  - apps/*
+  - packages/*
+
+# React Native / Metro resolves most reliably with a flat node_modules.
+nodeLinker: hoisted
+
+# pnpm blocks dependency build scripts by default; allow only what we need.
+allowBuilds:
+  esbuild: true
+  msgpackr-extract: false

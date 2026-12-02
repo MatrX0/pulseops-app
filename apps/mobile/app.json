@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "PulseOps",
+    "slug": "pulseops",
+    "scheme": "pulseops",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0D1014",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.pulseops.app"
+    },
+    "android": {
+      "package": "dev.pulseops.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D1014",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-system-ui",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/android-icon-monochrome.png",
+          "color": "#4FD1E8",
+          "defaultChannel": "critical"
+        }
+      ]
+    ]
+  }
+}

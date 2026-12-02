@@ -1,0 +1,23 @@
+{
+  "name": "pulseops-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PulseOps — mobile-first server & API health monitor",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "mobile": "pnpm --filter mobile start",
+    "api": "pnpm --filter api dev"
+  },
+  "engines": {
+    "node": ">=22.9"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "typescript-eslint": "^8.74.0"
+  }
+}

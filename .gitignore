@@ -1,0 +1,33 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+
+# env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+# Test-only self-signed certificate for the SSL inspector tests (see the fixtures README)
+!apps/api/src/test/fixtures/*.pem
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+
+# expo
+.expo/
+web-build/
+expo-env.d.ts
+apps/mobile/ios/
+apps/mobile/android/
+
+# tooling
+.turbo/
+*.tsbuildinfo
+graphify-out/
+
+
+ARCHITECTURE_AND_ROADMAP.md
+CLAUDE.md
